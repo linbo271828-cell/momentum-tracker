@@ -55,7 +55,7 @@ Data remains after fully closing and reopening the app.
    ```
 2. Start Expo:
    ```bash
-   npx expo start
+   npx expo start --go
    ```
 3. Open on:
    - iOS simulator
